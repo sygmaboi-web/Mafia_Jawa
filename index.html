@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mafia Jawa - Ninefoosion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mafia Jawa</h1>
+    <p>Market Day Kelas 9 SMP Islam Plus Baitul Maal - Ninefoosion</p>
+  </header>
+
+  <section id="produk">
+    <h2>🍴 Produk Kami</h2>
+    <div class="card">
+      <img src="corndog.jpg" alt="Corndog">
+      <h3>Corndog</h3>
+      <p>Kami menjual 2 ukuran:</p>
+      <ul>
+        <li>Kecil: Rp4.000</li>
+        <li>Besar: Rp7.000</li>
+      </ul>
+      <p><strong>Cara Pembuatan:</strong> Adonan tepung dibalut sosis/keju, digoreng hingga keemasan, lalu diberi saus pilihan. Crispy di luar, lembut di dalam!</p>
+    </div>
+
+    <div class="card">
+      <img src="redpoison.jpg" alt="Red Poison">
+      <h3>Toxic Red</h3>
+      <p>Minuman bersoda berwarna merah dengan rasa unik.  
+      Resepnya <strong>rahasia</strong>! Hanya tersedia di Mafia Jawa.  
+      Harga: Rp4.000</p>
+    </div>
+  </section>
+
+  <section id="poster">
+    <h2>📢 Poster Kami</h2>
+    <img src="jualancuy.jpg" alt="Poster Jualan Cuy">
+    <img src="jualan.jpg" alt="Poster Jualan">
+  </section>
+
+  <section id="kasir">
+    <h2>💰 Kasir & Pencatatan Penjualan</h2>
+    <div id="login">
+      <p>Masukkan Password untuk akses kasir:</p>
+      <input type="password" id="passwordInput" placeholder="Password">
+      <button onclick="checkPassword()">Login</button>
+      <p id="loginError" class="error"></p>
+    </div>
+
+    <div id="kasirPanel" style="display:none;">
+      <h3>Catat Penjualan</h3>
+      <label>Pilih Produk:</label>
+      <select id="produkSelect">
+        <option value="Corndog Kecil">Corndog Kecil - Rp4000</option>
+        <option value="Corndog Besar">Corndog Besar - Rp7000</option>
+        <option value="Toxic Red">Toxic Red - Rp4000</option>
+      </select>
+      <label>Jumlah:</label>
+      <input type="number" id="jumlahInput" value="1" min="1">
+      <button onclick="tambahTransaksi()">Tambah</button>
+
+      <h3>Riwayat Penjualan</h3>
+      <table id="tabelPenjualan">
+        <thead>
+          <tr>
+            <th>Produk</th>
+            <th>Jumlah</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <h3 id="totalKeseluruhan">Total Keseluruhan: Rp0</h3>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Mafia Jawa - Ninefoosion</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
